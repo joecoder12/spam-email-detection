@@ -9,48 +9,48 @@
   "test_emails_also_in_training": 366,
   "models": {
     "Perceptron": {
-      "accuracy": 0.9823,
-      "precision": 0.9848,
-      "recall": 0.978,
-      "f1": 0.9814,
-      "roc_auc": 0.9985,
-      "false_positives": 44,
-      "false_negatives": 64,
-      "errors": 108,
-      "accuracy_without_repeats": 0.9811
+      "accuracy": 0.9831,
+      "precision": 0.9805,
+      "recall": 0.9842,
+      "f1": 0.9823,
+      "roc_auc": 0.9984,
+      "false_positives": 57,
+      "false_negatives": 46,
+      "errors": 103,
+      "accuracy_without_repeats": 0.982
     },
     "MLP (1 hidden layer)": {
       "accuracy": 0.987,
-      "precision": 0.9856,
-      "recall": 0.9873,
+      "precision": 0.9886,
+      "recall": 0.9842,
       "f1": 0.9864,
       "roc_auc": 0.999,
-      "false_positives": 42,
-      "false_negatives": 37,
+      "false_positives": 33,
+      "false_negatives": 46,
       "errors": 79,
       "accuracy_without_repeats": 0.9862
     },
     "MLP (2 hidden layers)": {
-      "accuracy": 0.988,
+      "accuracy": 0.9882,
       "precision": 0.9876,
-      "recall": 0.9873,
-      "f1": 0.9875,
-      "roc_auc": 0.9989,
+      "recall": 0.9876,
+      "f1": 0.9876,
+      "roc_auc": 0.9988,
       "false_positives": 36,
-      "false_negatives": 37,
-      "errors": 73,
-      "accuracy_without_repeats": 0.9873
+      "false_negatives": 36,
+      "errors": 72,
+      "accuracy_without_repeats": 0.9874
     },
     "Naive Bayes": {
-      "accuracy": 0.979,
-      "precision": 0.9754,
-      "recall": 0.9808,
-      "f1": 0.9781,
-      "roc_auc": 0.9973,
-      "false_positives": 72,
-      "false_negatives": 56,
-      "errors": 128,
-      "accuracy_without_repeats": 0.9782
+      "accuracy": 0.9796,
+      "precision": 0.9774,
+      "recall": 0.9801,
+      "f1": 0.9787,
+      "roc_auc": 0.9975,
+      "false_positives": 66,
+      "false_negatives": 58,
+      "errors": 124,
+      "accuracy_without_repeats": 0.9789
     },
     "Logistic Regression": {
       "accuracy": 0.9867,
@@ -66,28 +66,28 @@
   },
   "perceptron_top_words": {
     "spam": [
-      "remove",
       "software",
+      "hello",
+      "remove",
       "sex",
       "mailman",
+      "http",
+      "vi",
       "php",
-      "pro",
       "iso num",
-      "girls",
-      "money",
-      "investment"
+      "traffic"
     ],
     "ham": [
       "enron",
       "vince",
-      "louise",
       "let know",
-      "questions",
+      "daren",
+      "louise",
+      "enron com",
       "steve",
-      "doc",
-      "model",
-      "draft",
-      "enron com"
+      "questions",
+      "energy",
+      "sally"
     ]
   }
 }
