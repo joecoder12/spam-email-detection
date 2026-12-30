@@ -20,10 +20,13 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python -m pytest
 
-  # Downloads the real dataset, trains all five models and keeps the results.
-  train:
+  # Downloads the real dataset, trains the models and keeps the results.
+  real-data:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    strategy:
+      matrix:
+        script: [train, cross_validate]
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
@@ -33,8 +36,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python download_data.py
       - run: python -m pytest tests/test_data.py
-      - run: python train.py
+      - run: rm -r results && python ${{ matrix.script }}.py
       - uses: actions/upload-artifact@v7
         with:
-          name: results
+          name: ${{ matrix.script }}-results
           path: results/

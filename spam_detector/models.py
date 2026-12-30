@@ -37,6 +37,6 @@ def build_models():
         "Perceptron": Perceptron(max_iter=1000, tol=1e-3, random_state=SEED),
         "MLP (1 hidden layer)": build_mlp((128,)),
         BEST_MODEL: build_mlp((128, 64)),
-        "Naive Bayes": MultinomialNB(),
+        "Naive Bayes": MultinomialNB(alpha=0.1),
         "Logistic Regression": LogisticRegression(max_iter=1000, random_state=SEED),
     }
