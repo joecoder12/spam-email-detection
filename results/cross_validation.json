@@ -1,0 +1,14 @@
+{
+  "Perceptron": {
+    "f1_mean": 0.9808,
+    "f1_std": 0.0014
+  },
+  "MLP (1 hidden layer)": {
+    "f1_mean": 0.986,
+    "f1_std": 0.0011
+  },
+  "MLP (2 hidden layers)": {
+    "f1_mean": 0.986,
+    "f1_std": 0.0018
+  }
+}

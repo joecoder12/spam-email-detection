@@ -1,0 +1,93 @@
+{
+  "emails": {
+    "original": 33716,
+    "after_removing_empty": 33665,
+    "after_removing_duplicates": 30462
+  },
+  "training_emails": 24369,
+  "test_emails": 6093,
+  "test_emails_also_in_training": 366,
+  "models": {
+    "Perceptron": {
+      "accuracy": 0.9823,
+      "precision": 0.9848,
+      "recall": 0.978,
+      "f1": 0.9814,
+      "roc_auc": 0.9985,
+      "false_positives": 44,
+      "false_negatives": 64,
+      "errors": 108,
+      "accuracy_without_repeats": 0.9811
+    },
+    "MLP (1 hidden layer)": {
+      "accuracy": 0.987,
+      "precision": 0.9856,
+      "recall": 0.9873,
+      "f1": 0.9864,
+      "roc_auc": 0.999,
+      "false_positives": 42,
+      "false_negatives": 37,
+      "errors": 79,
+      "accuracy_without_repeats": 0.9862
+    },
+    "MLP (2 hidden layers)": {
+      "accuracy": 0.988,
+      "precision": 0.9876,
+      "recall": 0.9873,
+      "f1": 0.9875,
+      "roc_auc": 0.9989,
+      "false_positives": 36,
+      "false_negatives": 37,
+      "errors": 73,
+      "accuracy_without_repeats": 0.9873
+    },
+    "Naive Bayes": {
+      "accuracy": 0.979,
+      "precision": 0.9754,
+      "recall": 0.9808,
+      "f1": 0.9781,
+      "roc_auc": 0.9973,
+      "false_positives": 72,
+      "false_negatives": 56,
+      "errors": 128,
+      "accuracy_without_repeats": 0.9782
+    },
+    "Logistic Regression": {
+      "accuracy": 0.9867,
+      "precision": 0.9806,
+      "recall": 0.9918,
+      "f1": 0.9862,
+      "roc_auc": 0.9987,
+      "false_positives": 57,
+      "false_negatives": 24,
+      "errors": 81,
+      "accuracy_without_repeats": 0.9859
+    }
+  },
+  "perceptron_top_words": {
+    "spam": [
+      "remove",
+      "software",
+      "sex",
+      "mailman",
+      "php",
+      "pro",
+      "iso num",
+      "girls",
+      "money",
+      "investment"
+    ],
+    "ham": [
+      "enron",
+      "vince",
+      "louise",
+      "let know",
+      "questions",
+      "steve",
+      "doc",
+      "model",
+      "draft",
+      "enron com"
+    ]
+  }
+}
