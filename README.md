@@ -101,6 +101,6 @@ Bengaluru. This repository is a clean rewrite of the code that follows the metho
 project report and gives the same test results.
 
 Dataset: Enron-Spam by V. Metsis, I. Androutsopoulos and G. Paliouras
-([paper](https://nes.aueb.gr/ipl/nlp/pubs/ceas2006_paper.pdf)), in the CSV version by
+([paper](https://www2.aueb.gr/users/ion/docs/ceas2006_paper.pdf)), in the CSV version by
 [M. Wiechmann](https://github.com/MWiechmann/enron_spam_data). The emails are not included in
 this repository.
